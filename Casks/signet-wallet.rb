@@ -1,6 +1,6 @@
 cask "signet-wallet" do
-  version "0.9.24"
-  sha256 "a22183f5807de3ebfade8a911be2f56ff98217f562423e04e009f762b16de4c2"
+  version "0.9.26"
+  sha256 "c9fccac0f898db19154fa97b3f5194df61e064a735bff46c3e577d654d9d44fa"
 
   url "https://github.com/drchrispinnock/signet/releases/download/v#{version}/Signet-#{version}.zip"
   name "Signet"
